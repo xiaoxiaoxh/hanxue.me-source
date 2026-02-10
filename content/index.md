@@ -9,12 +9,12 @@ disableFancyImage: true
 
 ## 🦸🏻‍♂️ About Me
 
-I am a fourth-year Computer Science Ph.D. candidate at [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/) and a member of [Machine Intelligence and Vision Group (MVIG)](https://www.mvig.org/) under the supervision of [Prof. Cewu Lu](https://www.mvig.org/) (卢策吾). I am also a member of [Wu Wen Jun Honorary Doctoral Program](https://ai.sjtu.edu.cn/info/announcements/204) (吴文俊荣誉博士班).
+I am a fifth-year Computer Science Ph.D. candidate at [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/) and a member of [Machine Intelligence and Vision Group (MVIG)](https://www.mvig.org/) under the supervision of [Prof. Cewu Lu](https://www.mvig.org/) (卢策吾). I am also a member of [Wu Wen Jun Honorary Doctoral Program](https://ai.sjtu.edu.cn/info/announcements/204) (吴文俊荣誉博士班).
 
 I receive my bachelor degree from Shanghai Jiao Tong Universiy in 2021. My research interests lie in Robotics and Computer Vision. Previously, I have been working on deformable object perception and manipulation. Now I am particularly interested in imitation learning with tactile/force sensing and low-cost data collection system.
 
 
-In the past, I have interned at [Microsoft Research Asia](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/) under the supervsion of [Han Hu](https://ancientmooner.github.io/) and [Yue Cao](http://yue-cao.me/). I also spent time with Prof. [Huazhe Xu](http://hxu.rocks/index.html) at Tsinghua University on my projects. In my spare time, I enjoy watching movies and playing with robots🤖.
+In the past, I have interned at [Microsoft Research Asia](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/) under the supervsion of [Han Hu](https://ancientmooner.github.io/), [Yue Cao](http://yue-cao.me/) and [Jifeng Dai](https://jifengdai.org/). I also spent time with Prof. [Huazhe Xu](http://hxu.rocks/index.html) at Tsinghua University on my projects. In my spare time, I enjoy watching movies and playing with robots🤖.
 
 
 ## 📰 News
@@ -35,14 +35,14 @@ Sep. 2021 - Present
 
 ::ExperienceRow{icon=microsoft.png}
 **Microsoft Research Asia**\
-Research Intern, advised by [Han Hu](https://ancientmooner.github.io/) and [Yue Cao](http://yue-cao.me/).\
+Research Intern, advised by [Han Hu](https://ancientmooner.github.io/), [Yue Cao](http://yue-cao.me/) and [Jifeng Dai](https://jifengdai.org/).\
 Jul. 2019 - Mar. 2020
 ::
 
 ::ExperienceRow{icon=sjtu.png}
 **Shanghai Jiao Tong University**\
 Bachelor of Engineering in Computer Science. \
-GPA 4.04/4.3, Rank 3/150 (Top 2%)\
+GPA 4.04/4.3, **Rank 3/150 (Top 2%)**\
 Sep 2016 - Jun. 2021
 ::
 
@@ -86,9 +86,9 @@ authors:
     - Chuan Wen†
     - Cewu Lu† (†equal advising)
 venue:
-    acronym: arXiv
-    year: 2025
-    name: "arXiv"
+    acronym: ICRA
+    year: 2026
+    name: "IEEE International Conference on Robotics and Automation (ICRA)"
 artifactLinks:
     Website: https://ericjin2002.github.io/SOE
     arXiv: https://arxiv.org/abs/2509.19292
@@ -114,9 +114,9 @@ authors:
     - Alejandro Castro
     - Chenfanfu Jiang (*Equal contribution)
 venue:
-    acronym: arXiv
-    year: 2025
-    name: "arXiv"
+    acronym: ICRA
+    year: 2026
+    name: "IEEE International Conference on Robotics and Automation (ICRA)"
 artifactLinks:
     Website: https://right-side-out.github.io/
     arXiv: https://arxiv.org/abs/2509.15953

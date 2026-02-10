@@ -46,9 +46,9 @@ authors:
     - Chuan Wen†
     - Cewu Lu† (†equal advising)
 venue:
-    acronym: arXiv
-    year: 2025
-    name: "arXiv"
+    acronym: ICRA
+    year: 2026
+    name: "IEEE International Conference on Robotics and Automation (ICRA)"
 artifactLinks:
     Website: https://ericjin2002.github.io/SOE
     arXiv: https://arxiv.org/abs/2509.19292
@@ -74,9 +74,9 @@ authors:
     - Alejandro Castro
     - Chenfanfu Jiang (*Equal contribution)
 venue:
-    acronym: arXiv
-    year: 2025
-    name: "arXiv"
+    acronym: ICRA
+    year: 2026
+    name: "IEEE International Conference on Robotics and Automation (ICRA)"
 artifactLinks:
     Website: https://right-side-out.github.io/
     arXiv: https://arxiv.org/abs/2509.15953
