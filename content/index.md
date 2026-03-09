@@ -33,6 +33,12 @@ Research assistant in [Machine Intelligence and Vision Group (MVIG)](https://www
 Sep. 2021 - Present
 ::
 
+::ExperienceRow{icon=noematrix.png}
+**Noematrix**\
+Research Intern\
+Jun. 2025 - Present
+::
+
 ::ExperienceRow{icon=microsoft.png}
 **Microsoft Research Asia**\
 Research Intern, advised by [Han Hu](https://ancientmooner.github.io/), [Yue Cao](http://yue-cao.me/) and [Jifeng Dai](https://jifengdai.org/).\
@@ -50,6 +56,56 @@ Sep 2016 - Jun. 2021
 ## 📄 Selected Publications
 ::PublicationRow
 ---
+title: "RoboPocket: Improve Robot Policies Instantly with Your Phone"
+thumbnail: robo_pocket.gif
+type: conference
+authors:
+    - Junjie Fang*
+    - Wendi Chen*
+    - Han Xue*
+    - Fangyuan Zhou*
+    - Tian Le
+    - Yi Wang
+    - Yuting Zhang
+    - Jun Lv
+    - Chuan Wen
+    - Cewu Lu (*Equal Contribution)
+venue:
+    acronym: arXiv
+    year: 2026
+    name: "arXiv"
+artifactLinks:
+    Website: https://robo-pocket.github.io/
+    arXiv: https://arxiv.org/abs/2603.05504
+---
+::
+
+::PublicationRow
+---
+title: "Rethinking Camera Choice: An Empirical Study on Fisheye Camera Properties in Robotic Manipulation"
+thumbnail: robo_fisheye.png
+type: conference
+authors:
+    - Han Xue*
+    - Nan Min*
+    - Xiaotong Liu*
+    - Wendi Chen
+    - Yuan Fang
+    - Jun Lv
+    - Cewu Lu†
+    - Chuan Wen† (*Equal contribution)
+venue:
+    acronym: CVPR
+    year: 2026
+    name: "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition."
+artifactLinks:
+    arXiv: https://arxiv.org/abs/2603.02139
+    Website: https://robo-fisheye.github.io/
+---
+::
+
+::PublicationRow
+---
 title: "ImplicitRDP: An End-to-End Visual-Force Diffusion Policy with Structural Slow-Fast Learning"
 thumbnail: ImplicitRDP.gif
 type: conference
@@ -62,7 +118,7 @@ authors:
     - Yang Jin
     - Shirun Tang
     - Chuan Wen†
-    - Cewu Lu† (†equal advising)
+    - Cewu Lu† (†Equal advising)
 venue:
     acronym: arXiv
     year: 2025
@@ -84,7 +140,7 @@ authors:
     - Han Xue
     - Wendi Chen
     - Chuan Wen†
-    - Cewu Lu† (†equal advising)
+    - Cewu Lu† (†Equal advising)
 venue:
     acronym: ICRA
     year: 2026

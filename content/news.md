@@ -11,6 +11,7 @@ subtitle: "📢 Latest: One paper (DeformPAM) is accepted by ICRA 2025!"
 ---
 ::
 
+- **03/03/2026** 🎉 One paper ([Robo-fisheye](https://robo-fisheye.github.io/)) is accepted by CVPR 2026!
 - **02/06/2026** 🎉 Two Papers ([SOE](https://ericjin2002.github.io/SOE) and [Right-Side-Out](https://right-side-out.github.io/)) are accepted by ICRA 2026!
 <!-- ![](/assets/img/me-news-google.png) -->
 - **06/18/2025** 🔥 [RDP](https://reactive-diffusion-policy.github.io/) is selected as the **Best Student Paper Award Finalist** @ RSS 2025!
