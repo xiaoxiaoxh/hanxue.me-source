@@ -29,7 +29,7 @@ Recently, I work at [Noematrix](https://www.noematrix.ai/) as a Research Scienti
 ::ExperienceRow{icon=noematrix.png}
 **Noematrix**\
 Research Scientist (Pre-training)\
-Jun. 2025 - Jul. 2026
+Jun. 2025 - Present
 ::
 
 ::ExperienceRow{icon=sjtu.png}
