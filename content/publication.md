@@ -10,6 +10,33 @@ title: Publications
 
 ::PublicationRow
 ---
+title: "Never Too Late for Force: Accelerating VLA Post-Training with Reactive Force Injection"
+thumbnail: LIFT.gif
+type: conference
+authors:
+    - Yi Wang*
+    - Wendi Chen*
+    - Zimo Wen*
+    - Han Xue
+    - Xueqi Li
+    - Wenye Yu
+    - Zhijie Chen
+    - Hao Yang
+    - Jun Lv
+    - Chuan Wen
+    - Cewu Lu (*Equal contribution)
+venue:
+    acronym: arXiv
+    year: 2026
+    name: "arXiv"
+artifactLinks:
+    Website: https://lift-policy.github.io/
+    arXiv: https://arxiv.org/abs/2607.14236
+---
+::
+
+::PublicationRow
+---
 title: "RoboPocket: Improve Robot Policies Instantly with Your Phone"
 thumbnail: robo_pocket.gif
 type: conference
@@ -74,13 +101,14 @@ authors:
     - Chuan Wen†
     - Cewu Lu† (†Equal advising)
 venue:
-    acronym: arXiv
-    year: 2025
-    name: "arXiv"
+    acronym: RA-L
+    year: 2026
+    name: "IEEE Robotics and Automation Letters"
 artifactLinks:
     Website: https://implicit-rdp.github.io/
     arXiv: https://arxiv.org/abs/2512.10946
 ---
+<span class="text-red-600 font-bold">🔥 Outstanding Paper Award [@SoS Workshop at CVPR 2026](https://sense-of-space.github.io/) </span> 
 ::
 
 ::PublicationRow

@@ -9,12 +9,12 @@ disableFancyImage: true
 
 ## 🦸🏻‍♂️ About Me
 
-I am a fifth-year Computer Science Ph.D. candidate at [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/) and a member of [Machine Intelligence and Vision Group (MVIG)](https://www.mvig.org/) under the supervision of [Prof. Cewu Lu](https://www.mvig.org/) (卢策吾). I am also a member of [Wu Wen Jun Honorary Doctoral Program](https://ai.sjtu.edu.cn/info/announcements/204) (吴文俊荣誉博士班).
+I am a Computer Science Ph.D. at [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/) and a member of [Machine Intelligence and Vision Group (MVIG)](https://www.mvig.org/) under the supervision of [Prof. Cewu Lu](https://www.mvig.org/) (卢策吾). I am also a member of [Wu Wen Jun Honorary Doctoral Program](https://ai.sjtu.edu.cn/info/announcements/204) (吴文俊荣誉博士班).
 
-I receive my bachelor degree from Shanghai Jiao Tong Universiy in 2021. My research interests lie in Robotics and Computer Vision. Previously, I have been working on deformable object perception and manipulation. Now I am particularly interested in imitation learning with tactile/force sensing and low-cost data collection system.
+I receive my bachelor degree from Shanghai Jiao Tong Universiy in 2021. My research interests lie in Robotics and Computer Vision. My research topics include data collection system, tactile/force sensing and deformable object perception/manipulation.
 
 
-In the past, I have interned at [Microsoft Research Asia](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/) under the supervsion of [Han Hu](https://ancientmooner.github.io/), [Yue Cao](http://yue-cao.me/) and [Jifeng Dai](https://jifengdai.org/). I also spent time with Prof. [Huazhe Xu](http://hxu.rocks/index.html) at Tsinghua University on my projects. In my spare time, I enjoy watching movies and playing with robots🤖.
+Recently, I work at [Noematrix](https://www.noematrix.ai/) as a Research Scientist for Robot Foundation Model Pre-training. In the past, I have interned at [Microsoft Research Asia](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/) under the supervsion of [Han Hu](https://ancientmooner.github.io/), [Yue Cao](http://yue-cao.me/) and [Jifeng Dai](https://jifengdai.org/). I also spent time with Prof. [Huazhe Xu](http://hxu.rocks/index.html) at Tsinghua University on my projects. In my spare time, I enjoy watching movies and playing with robots🤖.
 
 
 ## 📰 News
@@ -26,17 +26,17 @@ In the past, I have interned at [Microsoft Research Asia](https://www.microsoft.
 
 ## 🏫 Experiences
 
-::ExperienceRow{icon=sjtu.png}
-**Shanghai Jiao Tong University**\
-Ph.D. Student \
-Research assistant in [Machine Intelligence and Vision Group (MVIG)](https://www.mvig.org/), advised by [Prof. Cewu Lu](https://www.mvig.org/)\
-Sep. 2021 - Present
-::
-
 ::ExperienceRow{icon=noematrix.png}
 **Noematrix**\
-Research Intern\
-Jun. 2025 - Present
+Research Scientist (Pre-training)\
+Jun. 2025 - Jul. 2026
+::
+
+::ExperienceRow{icon=sjtu.png}
+**Shanghai Jiao Tong University**\
+Ph.D. of Engineering in Computer Science.\
+Research assistant in [Machine Intelligence and Vision Group (MVIG)](https://www.mvig.org/), advised by [Prof. Cewu Lu](https://www.mvig.org/)\
+Sep. 2021 - Jun. 2026
 ::
 
 ::ExperienceRow{icon=microsoft.png}
@@ -54,6 +54,33 @@ Sep 2016 - Jun. 2021
 
 
 ## 📄 Selected Publications
+::PublicationRow
+---
+title: "Never Too Late for Force: Accelerating VLA Post-Training with Reactive Force Injection"
+thumbnail: LIFT.gif
+type: conference
+authors:
+    - Yi Wang*
+    - Wendi Chen*
+    - Zimo Wen*
+    - Han Xue
+    - Xueqi Li
+    - Wenye Yu
+    - Zhijie Chen
+    - Hao Yang
+    - Jun Lv
+    - Chuan Wen
+    - Cewu Lu (*Equal contribution)
+venue:
+    acronym: arXiv
+    year: 2026
+    name: "arXiv"
+artifactLinks:
+    Website: https://lift-policy.github.io/
+    arXiv: https://arxiv.org/abs/2607.14236
+---
+::
+
 ::PublicationRow
 ---
 title: "RoboPocket: Improve Robot Policies Instantly with Your Phone"
@@ -120,13 +147,14 @@ authors:
     - Chuan Wen†
     - Cewu Lu† (†Equal advising)
 venue:
-    acronym: arXiv
-    year: 2025
-    name: "arXiv"
+    acronym: RA-L
+    year: 2026
+    name: "IEEE Robotics and Automation Letters"
 artifactLinks:
     Website: https://implicit-rdp.github.io/
     arXiv: https://arxiv.org/abs/2512.10946
 ---
+<span class="text-red-600 font-bold">🔥 Outstanding Paper Award [@SoS Workshop at CVPR 2026](https://sense-of-space.github.io/) </span> 
 ::
 
 ::PublicationRow
