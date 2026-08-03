@@ -8,7 +8,7 @@
                     <p class="w-full text-6xl py-4 m-0">Han Xue</p>
                     <p class="w-full text-xl pl-3 prose dark:prose-invert m-0">
                         薛寒  <br />
-                        CS Ph.D. Candidate <a href="https://en.sjtu.edu.cn/">@SJTU</a> <br />
+                        CS Ph.D <a href="https://en.sjtu.edu.cn/">@SJTU</a> <br />
                         Research Interests: Robotics, Computer Vision
                     </p>
                     <p class="mt-4 w-full pl-3 m-0">

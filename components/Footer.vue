@@ -6,7 +6,7 @@
                 <div>
                     <p class="text-sm">
                         薛寒 | Han Xue <br />
-                        CS Ph.D. Candidate <a href="https://en.sjtu.edu.cn/">@SJTU</a> <br />
+                        CS Ph.D <a href="https://en.sjtu.edu.cn/">@SJTU</a> <br />
                         Research Interests: Robotics, Computer Vision
                     </p>
                 </div>
