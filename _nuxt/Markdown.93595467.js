@@ -1,0 +1,1 @@
+import s from"./ContentSlot.d879b821.js";import{g as o,K as u,k as f,N as m}from"./entry.6a5b62d6.js";import"./node.e4a9c3bc.js";const l=o({name:"Markdown",extends:s,setup(t){const{parent:e}=m(),{between:n,default:a}=u(),r=f(()=>typeof t.unwrap=="string"?t.unwrap.split(" "):["*"]);return{fallbackSlot:a,tags:r,between:n,parent:e}}});export{l as default};
