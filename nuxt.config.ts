@@ -2,6 +2,11 @@
 export default defineNuxtConfig({
   ssr: true,
 
+  app: {
+    // Avoid cached 404 responses from the earlier Jekyll deployment.
+    buildAssetsDir: '/_nuxt/static-v2/'
+  },
+
   modules: [
     '@nuxt/content',
     '@nuxtjs/tailwindcss',
