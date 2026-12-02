@@ -7,6 +7,114 @@ title: Publications
 title: Publications
 ---
 ::
+::PublicationRow
+---
+title: "Liber-0: Emergent Zero-Shot Capabilities in Multi-Step Manipulation from 2.2 Million-Hour Human Experience"
+thumbnail: liber0.webp
+type: blog
+authors:
+    - LiberAI Team
+venue:
+    acronym: blog
+    year: 2026
+    name: blog
+artifactLinks:
+    Website: https://liberai.com/blog/liber0
+---
+::
+
+
+::PublicationRow
+---
+title: "RoboRSI: Stable, Efficient, and Reusable Robot Self-Evolution in Complex Real-World Environments"
+thumbnail: RoboRSI.gif
+type: conference
+authors:
+    - Zimo Wen*
+    - Yijin Chen*
+    - Yuxuan Cao*
+    - Wendi Chen
+    - Yanwen Zou
+    - Wenye Yu
+    - Fuhang Kuang
+    - Han Xue
+    - Jun Lv
+    - Chuan Wen†
+    - Cewu Lu† (*Equal contribution)
+venue:
+    acronym: arXiv
+    year: 2026
+    name: arXiv
+artifactLinks:
+    Website: https://lab.noematrix.ai/blog/2-roborsi
+    arXiv: https://arxiv.org/abs/2610.12424
+---
+::
+
+::PublicationRow
+---
+title: "Value as Memory: Online Value-Guided Post-training for General Robot Policies"
+thumbnail: VaM.gif
+type: conference
+authors:
+    - Wenye Yu*
+    - Yijin Chen*
+    - Kaiyi Xiong*
+    - Wenbo Han
+    - Wendi Chen
+    - Yang Jin
+    - Han Xue
+    - Jun Lv
+    - Cewu Lu†
+    - Chuan Wen† (*Equal contribution)
+venue:
+    acronym: arXiv
+    year: 2026
+    name: arXiv
+artifactLinks:
+    Website: https://virlus.github.io/vam
+    arXiv: https://arxiv.org/abs/2610.22368
+---
+::
+
+::PublicationRow
+---
+title: "Noe-0 Research Preview: Breaking Through the Dexterity Bottleneck with End-to-End Non-Embodied Data"
+thumbnail: Noe-0.gif
+type: blog
+authors:
+    - Noematrix Team
+venue:
+    acronym: blog
+    year: 2026
+    name: blog
+artifactLinks:
+    Website: https://lab.noematrix.ai/blog/1-noe-0-research-preview
+---
+::
+
+::PublicationRow
+---
+title: "FA-RDP: A Frequency-Adaptive Reactive Diffusion Policy for Contact-Rich Manipulation"
+thumbnail: FA-RDP.gif
+type: conference
+authors:
+    - Lifeng Zhuo*
+    - Wendi Chen*
+    - Han Xue
+    - Shirun Tang
+    - Jun Lv
+    - Cewu Lu†
+    - Chuan Wen† (*Equal contribution)
+venue:
+    acronym: arXiv
+    year: 2026
+    name: arXiv
+artifactLinks:
+    Website: https://fa-rdp.github.io/
+    arXiv: https://arxiv.org/abs/2607.28596
+---
+::
 
 ::PublicationRow
 ---
@@ -26,13 +134,14 @@ authors:
     - Chuan Wen
     - Cewu Lu (*Equal contribution)
 venue:
-    acronym: arXiv
+    acronym: CoRL
     year: 2026
-    name: "arXiv"
+    name: "Conference on Robot Learning."
 artifactLinks:
     Website: https://lift-policy.github.io/
     arXiv: https://arxiv.org/abs/2607.14236
 ---
+<span class="text-red-600 font-bold">🔥 Spotlight </span> 
 ::
 
 ::PublicationRow
@@ -50,11 +159,11 @@ authors:
     - Yuting Zhang
     - Jun Lv
     - Chuan Wen
-    - Cewu Lu (*Equal contribution)
+    - Cewu Lu (*Equal Contribution)
 venue:
-    acronym: arXiv
+    acronym: CoRL
     year: 2026
-    name: "arXiv"
+    name: "Conference on Robot Learning."
 artifactLinks:
     Website: https://robo-pocket.github.io/
     arXiv: https://arxiv.org/abs/2603.05504
@@ -80,8 +189,8 @@ venue:
     year: 2026
     name: "Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition."
 artifactLinks:
-    arXiv: https://arxiv.org/abs/2603.02139
     Website: https://robo-fisheye.github.io/
+    arXiv: https://arxiv.org/abs/2603.02139
 ---
 ::
 
