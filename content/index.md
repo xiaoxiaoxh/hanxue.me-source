@@ -11,8 +11,7 @@ disableFancyImage: true
 
 I am a Computer Science Ph.D. at [Shanghai Jiao Tong University](https://en.sjtu.edu.cn/) and a member of [Machine Intelligence and Vision Group (MVIG)](https://www.mvig.org/) under the supervision of [Prof. Cewu Lu](https://www.mvig.org/) (卢策吾). I am also a member of [Wu Wen Jun Honorary Doctoral Program](https://ai.sjtu.edu.cn/info/announcements/204) (吴文俊荣誉博士班).
 
-I receive my bachelor degree from Shanghai Jiao Tong Universiy in 2021. My research interests lie in Robotics and Computer Vision. My research topics include data collection system, tactile/force sensing and deformable object perception/manipulation.
-
+I receive my PhD degreee from Shanghai Jiao Tong Universiy in 2026. My research interests lie in Robotics and Computer Vision. My research topics include data collection system, tactile/force sensing, simulation/sim2real and deformable object manipulation.
 
 Recently, I work at [LiberAI](https://www.liberai.com/) for scaling up robot foundation models. In the past, I have interned at [Microsoft Research Asia](https://www.microsoft.com/en-us/research/lab/microsoft-research-asia/) under the supervsion of [Han Hu](https://ancientmooner.github.io/), [Yue Cao](http://yue-cao.me/) and [Jifeng Dai](https://jifengdai.org/). I also spent time with Prof. [Huazhe Xu](http://hxu.rocks/index.html) at Tsinghua University on my projects. In my spare time, I enjoy watching movies and playing with robots🤖.
 
